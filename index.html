@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Manuel Adames | Software QA Automation Engineer</title>
+  <title>Manuel Adames | SDET &amp; QA Automation Engineer</title>
+  <meta name="description" content="Manuel Adames, SDET and QA Automation Engineer. API and end-to-end test automation with Playwright, Cypress and TypeScript." />
 
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
@@ -198,6 +199,24 @@
       font-weight: 600;
     }
 
+    .xp-list {
+      margin: 0 0 4px 18px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .xp-list li { margin-bottom: 6px; }
+
+    .header-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+    .header-links a { font-size: 0.9rem; font-weight: 600; }
+
+    .contact-text { font-size: 0.98rem; font-weight: 600; }
+
     .xp-desc {
       font-size: 0.95rem;
       color: var(--muted);
@@ -349,6 +368,8 @@
       section { padding: 48px 0; }
       nav { gap: 18px; }
       .project-header { flex-direction: column; align-items: flex-start; }
+      .header-links { justify-content: center; }
+      .xp-list { text-align: left; }
     }
   </style>
 </head>
@@ -365,17 +386,23 @@
 
         <div class="header-text">
           <h1 class="name">Manuel Adames</h1>
-          <p class="title">Software QA Automation Engineer</p>
+          <p class="title">SDET | QA Automation Engineer</p>
           <p class="tagline">
-            QA Automation Engineer with 4+ years of experience in end-to-end web test automation and manual testing.
-            Strong in Cypress, Playwright, Stagehand, Selenium-based RPA, API testing, and CI/CD with Jenkins + Git.
+            SDET with 4+ years in software quality, focused on API and end-to-end test automation with
+            Playwright, Cypress and TypeScript. Most of my work has been in insurance technology.
           </p>
+          <div class="header-links">
+            <a href="assets/Manuel_Adames_CV.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
+            <a href="https://github.com/manueladames" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://linkedin.com/in/manueladames" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
         </div>
       </div>
     </header>
 
     <nav>
       <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#certifications">Certifications</a>
@@ -386,44 +413,82 @@
       <h2 class="section-title">About</h2>
       <div class="text">
         <p>
-          I'm a <span class="highlight">Software QA Automation Engineer</span> with over
-          <span class="highlight">4 years</span> of experience in software quality assurance, specializing in
-          <span class="highlight">end-to-end web test automation</span>.
+          I'm an <span class="highlight">SDET</span> with over
+          <span class="highlight">4 years</span> in software quality, specializing in
+          <span class="highlight">API and end-to-end test automation</span>.
         </p>
         <p>
-          I build and maintain automation suites using <span class="highlight">Cypress</span> and
-          <span class="highlight">Playwright</span>, and I’ve also automated browser workflows with
-          <span class="highlight">Stagehand</span> and <span class="highlight">Selenium-based RPA</span>.
+          Today I build API and UI automation with <span class="highlight">Playwright</span> and
+          <span class="highlight">TypeScript</span> for an enterprise SaaS platform: API coverage for new
+          microservices, <span class="highlight">data isolation</span> and contract checks,
+          <span class="highlight">API mocks</span> for hard-to-reproduce scenarios, and
+          <span class="highlight">CI pipelines in Azure DevOps</span> that teams can trust.
+        </p>
+        <p>
+          Before that, I spent almost four years testing client web products, building
+          <span class="highlight">Cypress</span> suites, browser automation with
+          <span class="highlight">Stagehand</span>, and <span class="highlight">Selenium-based RPA</span>.
           I’m strong with <span class="highlight">DOM analysis</span> and selector strategy
           (<span class="highlight">XPath/CSS</span>) to keep tests stable and reduce flakiness.
         </p>
         <p>
-          I’m experienced across the full testing lifecycle: requirements analysis, test planning, execution, and defect tracking.
-          I also integrate automation into <span class="highlight">CI pipelines (Jenkins)</span> to speed up feedback and release confidence.
+          I care about reliable test suites and fast, confident releases, and I enjoy onboarding and
+          mentoring new QA engineers.
         </p>
       </div>
     </section>
 
-    
+    <section id="experience">
+      <h2 class="section-title">Experience</h2>
+
+      <div class="xp-item">
+        <div class="xp-top">
+          <div class="xp-role">Software Development Engineer in Test · <span class="xp-company">Origami Risk</span></div>
+          <div class="xp-dates">Apr 2026 – Present</div>
+        </div>
+        <ul class="xp-list">
+          <li>Build API and UI automation in Playwright and TypeScript, with a focus on API coverage for new microservices.</li>
+          <li>Created tests that verify customer data isolation across services, and API mocks that make hard-to-reproduce scenarios testable.</li>
+          <li>Improved pipeline reliability in Azure DevOps, so failures point to real defects instead of noise.</li>
+          <li>Own functional and regression testing for several product areas, including AI-powered features, and mentor new QA engineers.</li>
+        </ul>
+      </div>
+
+      <div class="xp-item">
+        <div class="xp-top">
+          <div class="xp-role">Software QA Engineer · <span class="xp-company">GBH</span></div>
+          <div class="xp-dates">May 2022 – Mar 2026</div>
+        </div>
+        <ul class="xp-list">
+          <li>Tested features for client web applications, from requirements analysis and test planning to execution and defect tracking.</li>
+          <li>Wrote and tested Selenium-based RPA automations for an insurtech client, helping onboard 10+ insurance carriers.</li>
+          <li>Built end-to-end automation suites in Cypress, and browser automation with Playwright and Stagehand.</li>
+          <li>Integrated automation into Jenkins CI pipelines to improve release confidence.</li>
+        </ul>
+      </div>
+    </section>
 
     <section id="skills">
       <h2 class="section-title">Skills</h2>
 
       <div class="chip-row">
-        <span class="chip">Cypress</span>
         <span class="chip">Playwright</span>
-        <span class="chip">Stagehand</span>
-        <span class="chip">Selenium-based RPA</span>
-        <span class="chip">API Testing (Postman/Insomnia)</span>
-        <span class="chip">JavaScript</span>
         <span class="chip">TypeScript</span>
-        <span class="chip">Python</span>
-        <span class="chip">SQL</span>
+        <span class="chip">API Testing</span>
+        <span class="chip">Cypress</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">API Mocking</span>
+        <span class="chip">Postman / Insomnia</span>
+        <span class="chip">Selenium-based RPA</span>
+        <span class="chip">Stagehand</span>
+        <span class="chip">Azure DevOps</span>
         <span class="chip">Jenkins</span>
+        <span class="chip">AWS (CloudWatch, RDS, S3)</span>
+        <span class="chip">SQL</span>
+        <span class="chip">Python</span>
         <span class="chip">GitHub / GitLab</span>
         <span class="chip">JIRA</span>
-        <span class="chip">TestCaseLab</span>
-        <span class="chip">Testomat</span>
+        <span class="chip">LaunchDarkly</span>
         <span class="chip">XPath/CSS</span>
       </div>
     </section>
@@ -433,15 +498,15 @@
 
       <div class="project-item">
         <div class="project-header">
-          <h3 class="project-title">Playwright Automation – SauceDemo </h3>
+          <h3 class="project-title">Playwright Automation – SauceDemo</h3>
           <div class="project-links">
             <a class="project-link" href="https://github.com/manueladames/Playwright-Sauce-Demo" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="project-link" href="https://www.saucedemo.com/" target="_blank" rel="noopener noreferrer">Demo site</a>
           </div>
         </div>
         <p class="project-description">
-          End-to-end Playwright + TypeScript automation suite for the SauceDemo e-commerce site, built with Page Object Model (POM) and modern QA best practices.
-          <br />
-          <span style="color: var(--muted); font-weight: 600;">Demo site:</span> https://www.saucedemo.com/inventory.html
+          End-to-end Playwright + TypeScript suite for the SauceDemo e-commerce site: 45 test cases covering login,
+          inventory, cart, checkout and navigation, built with the Page Object Model and documented test cases.
         </p>
         <div class="project-tags">
           <span class="project-tag">Playwright</span>
@@ -471,7 +536,7 @@
           <span class="project-tag">Regression</span>
         </div>
       </div>
-      
+
     </section>
 
     <section id="certifications">
@@ -487,7 +552,7 @@
     <section id="contact">
       <h2 class="section-title">Contact</h2>
       <p class="contact-intro">
-        Want to connect or collaborate? Reach out — I’m open to QA opportunities, automation challenges, and networking with other engineers.
+        Want to connect or collaborate? Reach out. I’m open to SDET and QA automation opportunities, automation challenges, and networking with other engineers.
       </p>
 
       <div class="contact-links">
@@ -497,13 +562,18 @@
         </div>
 
         <div class="contact-item">
-          <span class="contact-label">Phone</span>
-          <a class="contact-link" href="tel:+18296801129">(829) 680-1129</a>
+          <span class="contact-label">LinkedIn</span>
+          <a class="contact-link" href="https://linkedin.com/in/manueladames" target="_blank" rel="noopener noreferrer">linkedin.com/in/manueladames</a>
         </div>
 
         <div class="contact-item">
-          <span class="contact-label">LinkedIn</span>
-          <a class="contact-link" href="https://linkedin.com/in/manueladames" target="_blank" rel="noopener noreferrer">linkedin.com/in/manueladames</a>
+          <span class="contact-label">GitHub</span>
+          <a class="contact-link" href="https://github.com/manueladames" target="_blank" rel="noopener noreferrer">github.com/manueladames</a>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">Location</span>
+          <span class="contact-text">Santo Domingo, Dominican Republic (UTC-4)</span>
         </div>
       </div>
     </section>
